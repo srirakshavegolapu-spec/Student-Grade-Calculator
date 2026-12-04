@@ -1,5 +1,4 @@
 # Student Grade Calculator
-
 print("===== Student Marks Calculator =====\n")
 
 # Get number of subjects
