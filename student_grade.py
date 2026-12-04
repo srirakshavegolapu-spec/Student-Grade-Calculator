@@ -1,3 +1,5 @@
+import matplotlib.pyplot as plt
+
 # Student Grade Calculator
 print("===== Student Marks Calculator =====\n")
 
@@ -59,3 +61,11 @@ else:
 
 print("Grade:", grade)
 
+#Display marks graph
+plt.bar(subject_names,marks)
+plt.ylim(0,100)
+plt.xlabel('Subjects')
+plt.ylabel('Marks')
+plt.title("Student Marks Graph")
+
+plt.show()
